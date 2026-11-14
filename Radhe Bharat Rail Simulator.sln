@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Radhe Bharat Rail Simulator", "Radhe Bharat Rail Simulator.csproj", "{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{F80DD4B5-6CF4-4A2C-8FAE-9EBC52B2CBB4}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

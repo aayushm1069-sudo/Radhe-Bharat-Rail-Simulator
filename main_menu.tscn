@@ -1,0 +1,501 @@
+[gd_scene format=3 uid="uid://blow8p50kf22h"]
+
+[ext_resource type="Texture2D" uid="uid://ce46e4c18vdhm" path="res://startup.png" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://lnu4ms7jk6y" path="res://MainMenu.cs" id="1_7vrkn"]
+
+[sub_resource type="FontVariation" id="FontVariation_noarx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r3fl7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jka67"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5arm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wc5p8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jsk3o"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4arys"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_fu7sn"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_fu7sn"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_bekt7"]
+
+[sub_resource type="Theme" id="Theme_vlew8"]
+
+[sub_resource type="FontVariation" id="FontVariation_rvsqc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nwbok"]
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_fu7sn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ww7n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4r8pa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3uioq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sgiul"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7i0xu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_th5g6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vx37f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_085r4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_puxbg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_me7ko"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nca3n"]
+
+[sub_resource type="FontVariation" id="FontVariation_vlew8"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_bekt7"]
+
+[sub_resource type="FontVariation" id="FontVariation_ncv88"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hdxto"]
+
+[sub_resource type="FontVariation" id="FontVariation_3c02t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qarp1"]
+
+[sub_resource type="FontVariation" id="FontVariation_5xtsk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8f3k3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5tf5e"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1r82v"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1vdtv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xmf6p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g23px"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wdl55"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l23rp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jp6su"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1m40v"]
+
+[node name="Main Menu" type="Control" unique_id=1433857248]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1205609255]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+localize_numeral_system = false
+texture = ExtResource("1_06t4h")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1777244697]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0, 0, 0, 1)
+light_mask = 259
+visibility_layer = 131
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -381.0
+offset_top = -108.999985
+offset_right = -306.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.4143454, 1.8756456)
+accessibility_region = true
+
+[node name="Play" type="Button" parent="VBoxContainer" unique_id=1902307437]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0.00212442, 0.02412515, 0.036507644, 1)
+clip_children = 2
+oversampling_with_scale = 2
+light_mask = 524288
+visibility_layer = 524288
+layout_mode = 2
+mouse_force_pass_scroll_events = false
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("FontVariation_noarx")
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_r3fl7")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_jka67")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_i5arm")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_wc5p8")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_jsk3o")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_4arys")
+button_mask = 0
+shortcut_feedback = false
+shortcut_in_tooltip = false
+text = "Play
+"
+icon = SubResource("ViewportTexture_fu7sn")
+flat = true
+autowrap_mode = 2
+autowrap_trim_flags = 0
+
+[node name="SelectRoute" type="Button" parent="VBoxContainer" unique_id=1595695984]
+clip_children = 2
+oversampling_with_scale = 2
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+button_mask = 7
+keep_pressed_outside = true
+text = "Select
+Route"
+icon = SubResource("CanvasTexture_fu7sn")
+flat = true
+clip_text = true
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=1683906391]
+clip_children = 2
+oversampling_with_scale = 2
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+button_mask = 7
+keep_pressed_outside = true
+text = "Settings "
+flat = true
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=1885050489]
+clip_children = 2
+oversampling_with_scale = 2
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+toggle_mode = true
+action_mode = 0
+button_mask = 7
+keep_pressed_outside = true
+button_group = SubResource("ButtonGroup_bekt7")
+text = "Exit"
+flat = true
+
+[node name="Graphics Pannel" type="VBoxContainer" parent="." unique_id=1511382099]
+visible = false
+layout_mode = 0
+offset_left = 838.0
+offset_top = 116.00006
+offset_right = 987.0
+offset_bottom = 252.00006
+scale = Vector2(1.0316539, 0.9908423)
+
+[node name="lowbtn" type="Button" parent="Graphics Pannel" unique_id=1545863424]
+layout_mode = 2
+text = "Low Graphics "
+
+[node name="mediumbtn" type="Button" parent="Graphics Pannel" unique_id=2100265647]
+layout_mode = 2
+text = "Medium Graphics "
+
+[node name="highbtn" type="Button" parent="Graphics Pannel" unique_id=2118186303]
+layout_mode = 2
+text = "High Graphics "
+
+[node name="ultrabtn" type="Button" parent="Graphics Pannel" unique_id=39949618]
+layout_mode = 2
+text = "Ultra Graphics "
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=973773060]
+use_hdr_2d = true
+audio_listener_enable_3d = true
+oversampling_override = 1.0
+title = "Open a File"
+position = Vector2i(0, 36)
+hdr_output_requested = true
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.rbrs")
+
+[node name="CabinControls" type="VBoxContainer" parent="." unique_id=716287724]
+visible = false
+modulate = Color(0, 0, 0, 1)
+clip_children = 1
+light_mask = 524800
+visibility_layer = 512
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.6473611
+anchor_top = 0.66361725
+anchor_right = 1.0213611
+anchor_bottom = 1.1266172
+offset_left = -436.76
+offset_top = -218.024
+offset_right = -620.60803
+offset_bottom = 240.07501
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5657275, 0.37485638)
+pivot_offset = Vector2(81.44061, 113.28414)
+theme = SubResource("Theme_vlew8")
+theme_override_constants/separation = 10
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CabLightBtn" type="Button" parent="CabinControls" unique_id=1279332825]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.4451698, 0.08961543, 1)
+theme_override_colors/font_outline_color = Color(0.9795359, 0.4733275, 0, 1)
+theme_override_fonts/font = SubResource("FontVariation_rvsqc")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxTexture_nwbok")
+text = "CabLight"
+icon = SubResource("AnimatedTexture_fu7sn")
+
+[node name="HeadLightBtn" type="Button" parent="CabinControls" unique_id=1843221821]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7ww7n")
+text = "HeadLight"
+
+[node name="RearLightBtn" type="Button" parent="CabinControls" unique_id=759320128]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 37
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4r8pa")
+text = "RearLight"
+
+[node name="MarkerFrontBtn" type="Button" parent="CabinControls" unique_id=115961178]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_3uioq")
+text = "MFronTLight"
+
+[node name="MarkerRearBtn" type="Button" parent="CabinControls" unique_id=142265885]
+layout_mode = 2
+theme_override_font_sizes/font_size = 37
+theme_override_styles/normal = SubResource("StyleBoxEmpty_sgiul")
+button_mask = 3
+keep_pressed_outside = true
+text = "MRearLight"
+
+[node name="WiperBtn" type="Button" parent="CabinControls" unique_id=1173148482]
+layout_mode = 2
+theme_override_font_sizes/font_size = 37
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7i0xu")
+text = "On/off"
+
+[node name="ThrottleUp" type="Button" parent="CabinControls" unique_id=1889427796]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_th5g6")
+text = "Increase"
+
+[node name="ThrottleDown" type="Button" parent="CabinControls" unique_id=1618671858]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_vx37f")
+text = "Decreased"
+
+[node name="BrakeReleaseBtn" type="Button" parent="CabinControls" unique_id=1270375447]
+layout_mode = 2
+theme_override_font_sizes/font_size = 31
+theme_override_styles/normal = SubResource("StyleBoxEmpty_085r4")
+text = "Decreased"
+
+[node name="BrakeApplyBtn" type="Button" parent="CabinControls" unique_id=1997002763]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxEmpty_puxbg")
+text = "Increase"
+
+[node name="electric loco" type="HBoxContainer" parent="." unique_id=596098061]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -387.99997
+offset_top = -207.0
+offset_right = -247.99997
+offset_bottom = -176.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.8411218, 1.7987236)
+alignment = 1
+
+[node name="Pantobtn-1" type="Button" parent="electric loco" unique_id=416436430]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98075813, 0.50021213, 9.62615e-07, 1)
+text = "panto-1"
+
+[node name="Pantobtn-2" type="Button" parent="electric loco" unique_id=806992628]
+layout_mode = 2
+text = "panto-2"
+
+[node name="ElectricHornBtn" type="Button" parent="electric loco" unique_id=1122905519]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25401905, 0.6910641, 5.7756904e-07, 1)
+text = "Horn"
+
+[node name="Diesel EMD Alco" type="VBoxContainer" parent="." unique_id=547591934]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.90288115, 1.2540051)
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="startbtn" type="Button" parent="Diesel EMD Alco" unique_id=803456517]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Power On"
+
+[node name="DieselHornBtn" type="Button" parent="Diesel EMD Alco" unique_id=1452022994]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Horn"
+
+[node name="CameraAngles" type="VBoxContainer" parent="." unique_id=995422205]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 192.0
+offset_top = -212.0
+offset_right = 563.0
+offset_bottom = 314.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.45014668, 0.76324064)
+pivot_offset = Vector2(113.50455, 230.79504)
+accessibility_region = true
+
+[node name="CamBtn0" type="Button" parent="CameraAngles" unique_id=1494118711]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.9345656, 0.40946895, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_me7ko")
+text = "Cab View"
+
+[node name="CamBtn1" type="Button" parent="CameraAngles" unique_id=1543041006]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.4432732, 0.100410916, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nca3n")
+text = "Passenger Window"
+
+[node name="CamBtn2" type="Button" parent="CameraAngles" unique_id=546417215]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99999994, 0.38199562, 0.094876744, 1)
+theme_override_colors/font_disabled_color = Color(0.87418026, 0.43760937, 0.7451048, 0.5019608)
+theme_override_fonts/font = SubResource("FontVariation_vlew8")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxLine_bekt7")
+text = "PassengerStandingAtGate "
+
+[node name="CamBtn3" type="Button" parent="CameraAngles" unique_id=1853639224]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8613959, 0.42534867, 0.12201435, 1)
+theme_override_fonts/font = SubResource("FontVariation_ncv88")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxTexture_hdxto")
+text = "FlybyOrbit"
+
+[node name="CamBtn4" type="Button" parent="CameraAngles" unique_id=830109081]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9000717, 0.37874818, 0.04823695, 1)
+theme_override_fonts/font = SubResource("FontVariation_3c02t")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxEmpty_qarp1")
+text = "TracksideStatic"
+
+[node name="CamBtn5" type="Button" parent="CameraAngles" unique_id=1458209273]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91057885, 0.35644907, 0.038904857, 1)
+theme_override_fonts/font = SubResource("FontVariation_5xtsk")
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxEmpty_8f3k3")
+text = "WalkingOnStation"
+
+[node name="CamBtn6" type="Button" parent="CameraAngles" unique_id=1295550699]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_5tf5e")
+text = "TrainShuntingView"
+
+[node name="CamBtn7" type="Button" parent="CameraAngles" unique_id=1704172408]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_1r82v")
+text = "SideTrainView"
+
+[node name="CamBtn8" type="Button" parent="CameraAngles" unique_id=551015352]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_1vdtv")
+text = "TrainStandingOnPlatform"
+
+[node name="CamBtn9" type="Button" parent="CameraAngles" unique_id=1772427632]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5237989, 0.7453275, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_xmf6p")
+text = "BirdEyeView"
+
+[node name="CamBtn10" type="Button" parent="CameraAngles" unique_id=1753023019]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35004774, 0.7332258, 0, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxEmpty_g23px")
+text = "ThreeFourthsView"
+
+[node name="CamBtn11" type="Button" parent="CameraAngles" unique_id=1351944692]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32924613, 0.77701634, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wdl55")
+text = "SideView"
+
+[node name="CamBtn12" type="Button" parent="CameraAngles" unique_id=2144733513]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.31396422, 0.70320183, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l23rp")
+text = "StationPassengerDepartingView"
+
+[node name="CamBtn13" type="Button" parent="CameraAngles" unique_id=483686652]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.34980077, 0.75878817, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jp6su")
+text = "StationPassengerArrivingView"
+
+[node name="CamBtn14" type="Button" parent="CameraAngles" unique_id=492184286]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.39138186, 0.7624213, 1.1551381e-06, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1m40v")
+text = "WalkoverBridgeView "
