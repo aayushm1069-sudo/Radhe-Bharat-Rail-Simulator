@@ -32,7 +32,7 @@ public partial class LocoThrottle : Area3D
 			UpdateLeverVisuals();
 			GD.Print($"RBRS Core: Throttle Power -> {Mathf.RoundToInt(_throttlePercent)}%");
 		 // --- BRIDGE CODE FOR THROTTLE ---
-			var mainMenuNode = GetNodeOrNull<MainMenu>("/root/MainMenu");
+			var mainMenuNode = GetNodeOrNull<MainMenu>("/root/Main Menu");
 			if (mainMenuNode != null)
 			{
 				// Yahan throttle input link hoga

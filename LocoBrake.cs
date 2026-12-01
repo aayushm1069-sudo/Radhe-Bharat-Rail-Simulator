@@ -34,7 +34,7 @@ public partial class LocoBrake : Area3D
 			UpdateBrakeVisuals();
 			GD.Print($"RBRS Core: Brake Applied -> {Mathf.RoundToInt(_brakeApplication)}% | BP Pressure -> {BrakePipePressure:F2} kg/cm²");
 		// --- BRIDGE CODE: ISKO YAHAN FUNCTION KE ANDAR RAKHNA HAI ---
-			var mainMenuNode = GetNodeOrNull<MainMenu>("/root/MainMenu"); // Apne Scene ke root name ke hisab se ("Main Menu" ya "MainMenu")
+			var mainMenuNode = GetNodeOrNull<MainMenu>("/root/Main Menu"); // Apne Scene ke root name ke hisab se ("Main Menu" ya "MainMenu")
 			if (mainMenuNode != null)
 			{
 				// Yahan aapka MainMenu ka sound ya physics sync karne ka dynamic system chalega
