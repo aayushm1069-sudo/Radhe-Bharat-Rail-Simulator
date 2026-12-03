@@ -89,3 +89,8 @@ We welcome every developer, 3D artist, sound designer, and railfan!
 ---
 
 *Built with passion in India 🇮🇳 by a BBA 2nd Semester Student & AI — Dedicated to the Indian Rail Simulation Community.*
+## 🛡️ Seeking Co-Maintainers & Technical Leads
+As a BBA student and solo creator of this open-source vision, I am actively looking for experienced **C# / Godot 4 developers** to step up as **Co-Maintainers**. 
+
+If you are passionate about Indian Railways and open-source game development, start by contributing a few PRs or reviewing issues—trusted contributors will be invited as core maintainers to help lead this project from Alpha to a full Gamers Release! 🚂🇮🇳
+
