@@ -93,8 +93,9 @@ We welcome every developer, 3D artist, sound designer, and railfan!
 As a BBA student and solo creator of this open-source vision, I am actively looking for experienced **C# / Godot 4 developers** to step up as **Co-Maintainers**. 
 
 If you are passionate about Indian Railways and open-source game development, start by contributing a few PRs or reviewing issues—trusted contributors will be invited as core maintainers to help lead this project from Alpha to a full Gamers Release! 🚂🇮🇳
-## 💻 System Requirements (Lightweight Engine)
-Because RBRS has zero heavy pre-loaded assets, hardware usage depends entirely on the `.rbrs` route pack you load:
-* **Minimum (For Light/Medium Routes):** Windows 10/11 (64-bit), 8 GB RAM, Integrated/Entry GPU, 500 MB Free Storage (SSD recommended).
-* **Recommended (For Ultra Graphics & Heavy 3D Routes):** 16 GB RAM, Dedicated/Modern Integrated Graphics (e.g., Radeon Vega / GTX), 512 GB SSD.
+## 💻 Engine Size & System Requirements
+* **Download Size (ZIP):** ~75.7 MB
+* **Extracted / Real Disk Size:** ~186.3 MB (Zero pre-loaded 3D assets)
+* **Minimum (Light/Medium `.rbrs` Routes):** Windows 10/11 (64-bit), 8 GB RAM, Integrated GPU, 500 MB Free Storage (SSD recommended).
+* **Recommended (Ultra Graphics & Heavy Routes):** 16/32 GB RAM, Dedicated/Modern Integrated GPU, 512 GB SSD.
 
